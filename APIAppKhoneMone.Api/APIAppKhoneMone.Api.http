@@ -1,0 +1,6 @@
+@APIAppKhoneMone.Api_HostAddress = http://localhost:5252
+
+GET {{APIAppKhoneMone.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

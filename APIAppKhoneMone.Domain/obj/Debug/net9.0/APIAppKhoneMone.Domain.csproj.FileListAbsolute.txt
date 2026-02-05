@@ -1,0 +1,12 @@
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Domain\bin\Debug\net9.0\APIAppKhoneMone.Domain.deps.json
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Domain\bin\Debug\net9.0\APIAppKhoneMone.Domain.dll
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Domain\bin\Debug\net9.0\APIAppKhoneMone.Domain.pdb
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Domain\obj\Debug\net9.0\APIAppKhoneMone.Domain.csproj.AssemblyReference.cache
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Domain\obj\Debug\net9.0\APIAppKhoneMone.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Domain\obj\Debug\net9.0\APIAppKhoneMone.Domain.AssemblyInfoInputs.cache
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Domain\obj\Debug\net9.0\APIAppKhoneMone.Domain.AssemblyInfo.cs
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Domain\obj\Debug\net9.0\APIAppKhoneMone.Domain.csproj.CoreCompileInputs.cache
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Domain\obj\Debug\net9.0\APIAppKhoneMone.Domain.dll
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Domain\obj\Debug\net9.0\refint\APIAppKhoneMone.Domain.dll
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Domain\obj\Debug\net9.0\APIAppKhoneMone.Domain.pdb
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Domain\obj\Debug\net9.0\ref\APIAppKhoneMone.Domain.dll

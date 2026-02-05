@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Infrastaructor\\Migrations\\20260205103817_mig-menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:APIAppKhoneMone.Infrastaructor\\Migrations\\20260205103817_mig-menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AA2D18-77EB-4EBA-892B-AFE11A289EA7}|APIAppKhoneMone.Infrastaructor\\APIAppKhoneMone.Infrastaructor.csproj|f:\\project\\applicationkhonemone\\apiappkhonemone\\apiappkhonemone.infrastaructor\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48AA2D18-77EB-4EBA-892B-AFE11A289EA7}|APIAppKhoneMone.Infrastaructor\\APIAppKhoneMone.Infrastaructor.csproj|solutionrelative:apiappkhonemone.infrastaructor\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Infrastaructor\\Migrations\\20260205103744_mig-menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:APIAppKhoneMone.Infrastaructor\\Migrations\\20260205103744_mig-menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05CD8B4C-74AF-4D97-8AD6-31D84B0810CB}|APIAppKhoneMone.Domain\\APIAppKhoneMone.Domain.csproj|f:\\project\\applicationkhonemone\\apiappkhonemone\\apiappkhonemone.domain\\entities\\users\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05CD8B4C-74AF-4D97-8AD6-31D84B0810CB}|APIAppKhoneMone.Domain\\APIAppKhoneMone.Domain.csproj|solutionrelative:apiappkhonemone.domain\\entities\\users\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05CD8B4C-74AF-4D97-8AD6-31D84B0810CB}|APIAppKhoneMone.Domain\\APIAppKhoneMone.Domain.csproj|f:\\project\\applicationkhonemone\\apiappkhonemone\\apiappkhonemone.domain\\entities\\menus\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05CD8B4C-74AF-4D97-8AD6-31D84B0810CB}|APIAppKhoneMone.Domain\\APIAppKhoneMone.Domain.csproj|solutionrelative:apiappkhonemone.domain\\entities\\menus\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05CD8B4C-74AF-4D97-8AD6-31D84B0810CB}|APIAppKhoneMone.Domain\\APIAppKhoneMone.Domain.csproj|f:\\project\\applicationkhonemone\\apiappkhonemone\\apiappkhonemone.domain\\entities\\rolemenus\\rolemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05CD8B4C-74AF-4D97-8AD6-31D84B0810CB}|APIAppKhoneMone.Domain\\APIAppKhoneMone.Domain.csproj|solutionrelative:apiappkhonemone.domain\\entities\\rolemenus\\rolemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05CD8B4C-74AF-4D97-8AD6-31D84B0810CB}|APIAppKhoneMone.Domain\\APIAppKhoneMone.Domain.csproj|f:\\project\\applicationkhonemone\\apiappkhonemone\\apiappkhonemone.domain\\entities\\roles\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05CD8B4C-74AF-4D97-8AD6-31D84B0810CB}|APIAppKhoneMone.Domain\\APIAppKhoneMone.Domain.csproj|solutionrelative:apiappkhonemone.domain\\entities\\roles\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05CD8B4C-74AF-4D97-8AD6-31D84B0810CB}|APIAppKhoneMone.Domain\\APIAppKhoneMone.Domain.csproj|f:\\project\\applicationkhonemone\\apiappkhonemone\\apiappkhonemone.domain\\entities\\userroles\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05CD8B4C-74AF-4D97-8AD6-31D84B0810CB}|APIAppKhoneMone.Domain\\APIAppKhoneMone.Domain.csproj|solutionrelative:apiappkhonemone.domain\\entities\\userroles\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Infrastaructor\\Migrations\\20260205102051_mig-adddb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:APIAppKhoneMone.Infrastaructor\\Migrations\\20260205102051_mig-adddb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665BED56-0674-46CF-8D87-4B0B3787F95F}|APIAppKhoneMone.Api\\APIAppKhoneMone.Api.csproj|f:\\project\\applicationkhonemone\\apiappkhonemone\\apiappkhonemone.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{665BED56-0674-46CF-8D87-4B0B3787F95F}|APIAppKhoneMone.Api\\APIAppKhoneMone.Api.csproj|solutionrelative:apiappkhonemone.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665BED56-0674-46CF-8D87-4B0B3787F95F}|APIAppKhoneMone.Api\\APIAppKhoneMone.Api.csproj|f:\\project\\applicationkhonemone\\apiappkhonemone\\apiappkhonemone.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{665BED56-0674-46CF-8D87-4B0B3787F95F}|APIAppKhoneMone.Api\\APIAppKhoneMone.Api.csproj|solutionrelative:apiappkhonemone.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48AA2D18-77EB-4EBA-892B-AFE11A289EA7}|APIAppKhoneMone.Infrastaructor\\APIAppKhoneMone.Infrastaructor.csproj|f:\\project\\applicationkhonemone\\apiappkhonemone\\apiappkhonemone.infrastaructor\\apiappkhonemone.infrastaructor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{48AA2D18-77EB-4EBA-892B-AFE11A289EA7}|APIAppKhoneMone.Infrastaructor\\APIAppKhoneMone.Infrastaructor.csproj|solutionrelative:apiappkhonemone.infrastaructor\\apiappkhonemone.infrastaructor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665BED56-0674-46CF-8D87-4B0B3787F95F}|APIAppKhoneMone.Api\\APIAppKhoneMone.Api.csproj|f:\\project\\applicationkhonemone\\apiappkhonemone\\apiappkhonemone.api\\apiappkhonemone.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{665BED56-0674-46CF-8D87-4B0B3787F95F}|APIAppKhoneMone.Api\\APIAppKhoneMone.Api.csproj|solutionrelative:apiappkhonemone.api\\apiappkhonemone.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{772E7B62-ADB6-48B4-83BD-C607900DC135}|APIAppKhoneMone.Application\\APIAppKhoneMone.Application.csproj|f:\\project\\applicationkhonemone\\apiappkhonemone\\apiappkhonemone.application\\apiappkhonemone.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{772E7B62-ADB6-48B4-83BD-C607900DC135}|APIAppKhoneMone.Application\\APIAppKhoneMone.Application.csproj|solutionrelative:apiappkhonemone.application\\apiappkhonemone.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260205103817_mig-menu.cs",
+              "DocumentMoniker": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Infrastaructor\\Migrations\\20260205103817_mig-menu.cs",
+              "RelativeDocumentMoniker": "APIAppKhoneMone.Infrastaructor\\Migrations\\20260205103817_mig-menu.cs",
+              "ToolTip": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Infrastaructor\\Migrations\\20260205103817_mig-menu.cs",
+              "RelativeToolTip": "APIAppKhoneMone.Infrastaructor\\Migrations\\20260205103817_mig-menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T10:38:17.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260205103744_mig-menu.cs",
+              "DocumentMoniker": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Infrastaructor\\Migrations\\20260205103744_mig-menu.cs",
+              "RelativeDocumentMoniker": "APIAppKhoneMone.Infrastaructor\\Migrations\\20260205103744_mig-menu.cs",
+              "ToolTip": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Infrastaructor\\Migrations\\20260205103744_mig-menu.cs",
+              "RelativeToolTip": "APIAppKhoneMone.Infrastaructor\\Migrations\\20260205103744_mig-menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T10:37:44.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Domain\\Entities\\UserRoles\\UserRole.cs",
+              "RelativeDocumentMoniker": "APIAppKhoneMone.Domain\\Entities\\UserRoles\\UserRole.cs",
+              "ToolTip": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Domain\\Entities\\UserRoles\\UserRole.cs",
+              "RelativeToolTip": "APIAppKhoneMone.Domain\\Entities\\UserRoles\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T10:32:13.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RoleMenu.cs",
+              "DocumentMoniker": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Domain\\Entities\\RoleMenus\\RoleMenu.cs",
+              "RelativeDocumentMoniker": "APIAppKhoneMone.Domain\\Entities\\RoleMenus\\RoleMenu.cs",
+              "ToolTip": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Domain\\Entities\\RoleMenus\\RoleMenu.cs",
+              "RelativeToolTip": "APIAppKhoneMone.Domain\\Entities\\RoleMenus\\RoleMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T10:31:09.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Domain\\Entities\\Menus\\Menu.cs",
+              "RelativeDocumentMoniker": "APIAppKhoneMone.Domain\\Entities\\Menus\\Menu.cs",
+              "ToolTip": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Domain\\Entities\\Menus\\Menu.cs",
+              "RelativeToolTip": "APIAppKhoneMone.Domain\\Entities\\Menus\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T10:25:38.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Role.cs",
+              "DocumentMoniker": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Domain\\Entities\\Roles\\Role.cs",
+              "RelativeDocumentMoniker": "APIAppKhoneMone.Domain\\Entities\\Roles\\Role.cs",
+              "ToolTip": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Domain\\Entities\\Roles\\Role.cs",
+              "RelativeToolTip": "APIAppKhoneMone.Domain\\Entities\\Roles\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T10:23:35.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260205102051_mig-adddb.cs",
+              "DocumentMoniker": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Infrastaructor\\Migrations\\20260205102051_mig-adddb.cs",
+              "RelativeDocumentMoniker": "APIAppKhoneMone.Infrastaructor\\Migrations\\20260205102051_mig-adddb.cs",
+              "ToolTip": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Infrastaructor\\Migrations\\20260205102051_mig-adddb.cs",
+              "RelativeToolTip": "APIAppKhoneMone.Infrastaructor\\Migrations\\20260205102051_mig-adddb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T10:20:51.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Domain\\Entities\\Users\\User.cs",
+              "RelativeDocumentMoniker": "APIAppKhoneMone.Domain\\Entities\\Users\\User.cs",
+              "ToolTip": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Domain\\Entities\\Users\\User.cs",
+              "RelativeToolTip": "APIAppKhoneMone.Domain\\Entities\\Users\\User.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABsAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T10:10:50.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Infrastaructor\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "APIAppKhoneMone.Infrastaructor\\Data\\AppDbContext.cs",
+              "ToolTip": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Infrastaructor\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "APIAppKhoneMone.Infrastaructor\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T10:15:14.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "APIAppKhoneMone.Api\\appsettings.json",
+              "ToolTip": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Api\\appsettings.json",
+              "RelativeToolTip": "APIAppKhoneMone.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-05T10:19:21.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Api\\Program.cs",
+              "RelativeDocumentMoniker": "APIAppKhoneMone.Api\\Program.cs",
+              "ToolTip": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Api\\Program.cs",
+              "RelativeToolTip": "APIAppKhoneMone.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T10:17:10.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "APIAppKhoneMone.Infrastaructor",
+              "DocumentMoniker": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Infrastaructor\\APIAppKhoneMone.Infrastaructor.csproj",
+              "RelativeDocumentMoniker": "APIAppKhoneMone.Infrastaructor\\APIAppKhoneMone.Infrastaructor.csproj",
+              "ToolTip": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Infrastaructor\\APIAppKhoneMone.Infrastaructor.csproj",
+              "RelativeToolTip": "APIAppKhoneMone.Infrastaructor\\APIAppKhoneMone.Infrastaructor.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-05T10:03:06.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "APIAppKhoneMone.Application",
+              "DocumentMoniker": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Application\\APIAppKhoneMone.Application.csproj",
+              "RelativeDocumentMoniker": "APIAppKhoneMone.Application\\APIAppKhoneMone.Application.csproj",
+              "ToolTip": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Application\\APIAppKhoneMone.Application.csproj",
+              "RelativeToolTip": "APIAppKhoneMone.Application\\APIAppKhoneMone.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-05T09:53:55.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "APIAppKhoneMone.Api",
+              "DocumentMoniker": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Api\\APIAppKhoneMone.Api.csproj",
+              "RelativeDocumentMoniker": "APIAppKhoneMone.Api\\APIAppKhoneMone.Api.csproj",
+              "ToolTip": "F:\\Project\\ApplicationKhoneMone\\APIAppKhoneMone\\APIAppKhoneMone.Api\\APIAppKhoneMone.Api.csproj",
+              "RelativeToolTip": "APIAppKhoneMone.Api\\APIAppKhoneMone.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-05T09:46:53.085Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

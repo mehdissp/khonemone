@@ -1,0 +1,17 @@
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\bin\Debug\net9.0\APIAppKhoneMone.Infrastaructor.deps.json
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\bin\Debug\net9.0\APIAppKhoneMone.Infrastaructor.runtimeconfig.json
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\bin\Debug\net9.0\APIAppKhoneMone.Infrastaructor.dll
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\bin\Debug\net9.0\APIAppKhoneMone.Infrastaructor.pdb
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\bin\Debug\net9.0\APIAppKhoneMone.Domain.dll
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\bin\Debug\net9.0\APIAppKhoneMone.Domain.pdb
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\obj\Debug\net9.0\APIAppKhoneMone.Infrastaructor.csproj.AssemblyReference.cache
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\obj\Debug\net9.0\APIAppKhoneMone.Infrastaructor.GeneratedMSBuildEditorConfig.editorconfig
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\obj\Debug\net9.0\APIAppKhoneMone.Infrastaructor.AssemblyInfoInputs.cache
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\obj\Debug\net9.0\APIAppKhoneMone.Infrastaructor.AssemblyInfo.cs
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\obj\Debug\net9.0\APIAppKhoneMone.Infrastaructor.csproj.CoreCompileInputs.cache
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\obj\Debug\net9.0\APIAppKh.29EF3626.Up2Date
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\obj\Debug\net9.0\APIAppKhoneMone.Infrastaructor.dll
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\obj\Debug\net9.0\refint\APIAppKhoneMone.Infrastaructor.dll
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\obj\Debug\net9.0\APIAppKhoneMone.Infrastaructor.pdb
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\obj\Debug\net9.0\APIAppKhoneMone.Infrastaructor.genruntimeconfig.cache
+F:\Project\ApplicationKhoneMone\APIAppKhoneMone\APIAppKhoneMone.Infrastaructor\obj\Debug\net9.0\ref\APIAppKhoneMone.Infrastaructor.dll
